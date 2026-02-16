@@ -1,0 +1,37 @@
+{
+  "cases": [
+    {
+      "id": "case_001",
+      "title": "Penipuan Investasi Bodong CryptoX",
+      "type": "Investasi Bodong",
+      "chronology": "Korban dijanjikan keuntungan 50% per bulan dari investasi cryptocurrency. Setelah transfer dana sebesar Rp 15.000.000, pelaku menghilang dan grup WhatsApp dibubarkan.",
+      "description": "Modus operandi: Pelaku membuat grup WhatsApp dengan anggota yang sebagian besar adalah akun palsu yang memamerkan keuntungan. Korban diiming-imingi return tinggi tanpa risiko. Setelah transfer, pelaku memblokir korban.",
+      "evidence": ["screenshot_chat_1.jpg", "bukti_transfer_1.jpg"],
+      "status": "verified",
+      "dateReported": "2024-12-15",
+      "dateVerified": "2024-12-18"
+    },
+    {
+      "id": "case_002",
+      "title": "Scammer Jual Beli Online - iPhone Murah",
+      "type": "Penipuan Online Shop",
+      "chronology": "Pelaku menawarkan iPhone 15 Pro dengan harga di bawah pasar (Rp 8.000.000). Korban tertarik dan melakukan transfer DP. Setelah transfer, pelaku tidak mengirim barang dan memblokir kontak korban.",
+      "description": "Modus: Menawarkan barang elektronik dengan harga murah di marketplace dan media sosial. Menggunakan akun palsu dengan foto dan testimoni palsu. Meminta transfer ke rekening atas nama orang berbeda.",
+      "evidence": ["screenshot_marketplace.jpg", "bukti_tf.jpg"],
+      "status": "verified",
+      "dateReported": "2024-12-10",
+      "dateVerified": "2024-12-12"
+    },
+    {
+      "id": "case_003",
+      "title": "Phishing Link - Hadiah Undian Bank",
+      "type": "Phishing",
+      "chronology": "Korban menerima SMS yang mengaku dari bank terkenal, menyatakan menang undian Rp 50.000.000. Korban mengklik link dan mengisi data kartu kredit. Beberapa jam kemudian, saldo kartu kredit habis.",
+      "description": "Modus: Mengirim SMS/WA dengan link palsu yang tampilannya mirip website resmi bank. Data yang diambil digunakan untuk transaksi online di luar negeri.",
+      "evidence": ["sms_phishing.jpg", "website_palsu.jpg"],
+      "status": "verified",
+      "dateReported": "2024-12-05",
+      "dateVerified": "2024-12-08"
+    }
+  ]
+}
